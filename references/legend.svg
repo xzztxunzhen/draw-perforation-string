@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" fill="#12364b">
+<title>实体轮廓与计长分界示意</title>
+<defs>
+ <linearGradient id="steel" x2="0%" y2="100%"><stop stop-color="#abc0ca"/><stop offset=".35" stop-color="#f6fafb"/><stop offset="1" stop-color="#94adbd"/></linearGradient>
+ <marker id="a" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse"><path d="M0 0 8 3 0 6Z" fill="#235375"/></marker>
+</defs>
+<rect width="900" height="290" fill="white"/>
+<g text-anchor="middle"><text x="285" y="39">同一实体 · 外轮廓连续</text><text x="575" y="39">实际接头</text><text x="740" y="39">相邻管段</text></g>
+<g stroke="#235375" fill="none"><path d="M285 47v35M575 47v27M740 47v35"/></g>
+<g fill="url(#steel)" stroke="#162f40" stroke-width="2"><path d="M65 83H550V155H65Z"/><rect x="550" y="75" width="50" height="88"/><path d="M600 83H835V155H600Z"/></g>
+<path d="M42 119H858" stroke="#a64430" stroke-dasharray="20 5 3 5"/>
+<g stroke="#235375" fill="none"><path d="M65 165V250M305 165V210M835 165V250"/>
+<g marker-start="url(#a)" marker-end="url(#a)"><path d="M65 202H305"/><path d="M305 202H835"/><path d="M65 244H835"/></g></g>
+<g text-anchor="middle"><text x="185" y="194">A</text><text x="570" y="194">B（含接头）</text><text x="450" y="236">L = A + B</text><text x="450" y="274" font-size="14">图外尺寸界线仅表示计长分界 · 示意图不按比例</text></g></svg>
